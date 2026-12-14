@@ -7,7 +7,7 @@ initial_trees <- read.csv("initial_trees.csv")
 genome.file <- tempfile(pattern = "Inc", fileext = ".fna")
 entrezDownload(initial_trees$NCBI.Accession.Number, out.file = genome.file, verbose = T)
 
-###### in bash ###### 
+###### in another bash window while R is still open ###### 
 open $TMPDIR
 cp entrezDownload_output compiled.fasta   #entrezDownload stored in a temp file 
 
