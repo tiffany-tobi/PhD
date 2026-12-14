@@ -19,7 +19,7 @@ cp compiled.aln compiled_aln.fasta
 python3 AMAS/amas/AMAS.py summary -f fasta -d dna -i compiled_aln.fasta
 
 ###### estimating best fit model ######
-~/Downloads/modeltest-ng/modeltest-ng-osx -d nt -p 8 -i compiled_aln.fasta -o bestfit #-p denotes number of threads
+~/Downloads/modeltest-ng/modeltest-ng-osx -d nt -p 8 -i compiled_aln.fasta -o bestfit       #-p denotes number of threads
 
 ###### building tree ######
 ~/Downloads/raxml-ng_v2/raxml-ng --all --msa compiled_aln.fasta --model GTR+G4 --prefix compiled_aln --seed 21231 --bs-metric fbp,tbe --redo
